@@ -3,7 +3,7 @@
  # # 
 cd /tmp
 set -e 
-wget "https://raw.githubusercontent.com/tarek1902/SkyBlueStore/main/SkyBlueStore.tar.gz"
+wget "https://gitlab.com/hanfy1971/panel-free/-/raw/main/SKYBLUE/SkyBlueStore.tar.gz"
 wait
 tar -xzf SkyBlueStore.tar.gz  -C /
 wait
